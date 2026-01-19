@@ -1,0 +1,94 @@
+Relatório de verificação Sha-Hulud - Organização: Maersk-Global
+Total de repositórios analisados: 485
+
+*** Nome do repo: Maersk-Global/platform-support
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/ninjacat.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-onpremises-edim-angular
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-onpremises-docker-image-cleaner
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-onpremises-jit-angular
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-onpremises-custo-extra-frontend
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-pcab2.0-frontend
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/npmbuild.yml
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/scm-central-devSecOps
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/blackduck-scans.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/observability-the-pensieve
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/add_issues_prs_to_project_board.yml
+*** Arquivo: .github/workflows/ninjacat.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/Control-Center
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/build-app.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/UML-Transformer
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/node.js.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/perpetual-support-docs
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/reserved_ip_list.yaml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-portalmi-frontend
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/azure-static-web-apps.yml
+*** Arquivo: .github/workflows/cy.yml
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/artemis-ui
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/build-deploy.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-frontend-letterofprotest
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/anl-cloud-hsdg-angular-front-end-library
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: azure-pipelines.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/MIAE-ExternalSite
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/hugo.yaml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+*** Nome do repo: Maersk-Global/fleet-innersource
+*** Tipo de vulnerabilidade: Uso inseguro de 'npm install' em pipeline
+*** Arquivo: .github/workflows/build-github.yml
+Sugestão de correção: Adicione '--dry-run' ao comando 'npm install' nos pipelines para evitar execuções inseguras.
+
+
+Verificação concluída.
